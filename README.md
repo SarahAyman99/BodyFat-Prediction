@@ -1,3 +1,11 @@
+
+
+
+
+
+
+https://github.com/user-attachments/assets/49fc42c5-b0e7-4eef-967d-9cacf29414f7
+
 Body Fat Percentage Prediction System
 
 An end-to-end Machine Learning web application deployed live, designed to predict body fat percentage from body circumference measurements and provide personalized wellness recommendations.
